@@ -1,4 +1,4 @@
-# Hey, I'm RainCore! Nice to Meet You!
+# Hey, I'm RainCore! Nice to Meet You! <img src="https://raw.githubusercontent.com/MartinHeinz/MartinHeinz/master/wave.gif" width="30px">
 
 ###
 
@@ -59,7 +59,7 @@ QQ bot 开发者，折腾 NoneBot、Yunzai、AstrBot 的 bot 栈。\
 ###
 
 <div align="center">
-  <a href="https://blog.baka86.love">Blog</a> · <a href="https://tokens.ci/u/baka86">tokens.ci</a>
+  <a href="https://blog.baka86.love">Blog</a> · <a href="https://tokens.ci/u/baka86">tokens.ci</a> · <a href="https://qm.qq.com/q/UoZQ2AT26Y">QQ</a>
 </div>
 
 ###
