@@ -59,7 +59,9 @@ QQ bot 开发者，折腾 NoneBot、Yunzai、AstrBot 的 bot 栈。\
 ###
 
 <div align="center">
-  <a href="https://blog.baka86.love">Blog</a> · <a href="https://tokens.ci/u/baka86">tokens.ci</a> · <a href="https://qm.qq.com/q/UoZQ2AT26Y">QQ</a>
+  <a href="https://blog.baka86.love"><img src="https://img.shields.io/badge/Blog-FF7139?style=for-the-badge&logo=rss&logoColor=white" alt="Blog" /></a>
+  <a href="https://qm.qq.com/q/UoZQ2AT26Y"><img src="https://img.shields.io/badge/QQ-12B7F5?style=for-the-badge&logo=tencentqq&logoColor=white" alt="QQ" /></a>
+  <a href="https://tokens.ci/u/baka86"><img src="https://img.shields.io/badge/tokens.ci-000000?style=for-the-badge" alt="tokens.ci" /></a>
 </div>
 
 ###
