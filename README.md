@@ -9,7 +9,7 @@
 音游玩家，maimai / Arcaea / Paradigm 都玩，也给它们写工具。\
 QQ bot 开发者，折腾 NoneBot、Yunzai、AstrBot 的 bot 栈。\
 喜欢自托管小服务，站点都在 baka86.love 下面。\
-折腾的方向：查分、谱面预览、bot 插件、游戏私服。
+折腾的方向：查分、谱面预览、bot 插件。
 
 ###
 
